@@ -1,6 +1,18 @@
 import telebot
 from telebot import types
-import json, os
+import json, os, threading
+from flask import Flask
+
+app = Flask(__name__)
+@app.route('/')
+def home():
+    return "البوت شغال!"
+
+def run_flask():
+    port = int(os.environ.get("PORT", 10000))
+    app.run(host="0.0.0.0", port=port)
+
+threading.Thread(target=run_flask, daemon=True).start()
 
 TOKEN = "9096957803:AAHAPJzWJa_R7ctbg0_RnK26HwtvW_p13y0"
 ADMIN_ID = 8094611937
