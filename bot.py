@@ -20,4 +20,4 @@ US = [("America Monthly", 9.5, "$9.5"), ("America Weekly", 3.5, "$3.5")]
 TR = [("Turkey Monthly", 9.5, "$9.5"), ("Turkey Weekly", 3.5, "$3.5")]
 SY = [("Syria Monthly", 9.5, "$9.5"), ("Syria Weekly", 3.5, "$3.5")]
 
-@bot.message
+@bot.message_handler(commands=['start'])
