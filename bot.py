@@ -15,9 +15,9 @@ def home():
 def run_flask():
     port = int(os.environ.get("PORT", 10000))
     app.run(host="0.0.0.0", port=port)   
-EU = [("Europe Monthly", 9.5, "$9.5"), ("Europe Weekly", 3.5, "$3.5")]
-US = [("America Monthly", 9.5, "$9.5"), ("America Weekly", 3.5, "$3.5")]
-TR = [("Turkey Monthly", 9.5, "$9.5"), ("Turkey Weekly", 3.5, "$3.5")]
-SY = [("Syria Monthly", 9.5, "$9.5"), ("Syria Weekly", 3.5, "$3.5")]
+    EU=[("A",9.5,"$9.5")]
+US=[("A",9.5,"$9.5")]
+TR=[("A",9.5,"$9.5")]
+SY=[("A",9.5,"$9.5")]
 
 @bot.message_handler(commands=['start'])
